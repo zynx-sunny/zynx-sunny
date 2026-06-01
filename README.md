@@ -1,16 +1,37 @@
+# Hi, I'm Sunny Kumar 👋
 
+## About Me
 
-<!--
-**zynx-sunny/zynx-sunny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 BCA Student
+- 💻 Learning Software Engineering
+- 🐧 Exploring Linux and Cloud Technologies
+- 🚀 Building projects and improving every day
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- React
+- Node.js
+- Express.js
+- MongoDB
+- Git & GitHub
+- Linux
+
+## Featured Projects
+
+### 📝 MERN Notes App
+Full Stack Notes Application with JWT Authentication and MongoDB.
+
+### 🌐 Portfolio Website
+Personal portfolio showcasing my projects and learning journey.
+
+## Currently Learning
+
+- Linux
+- Git & GitHub
+- Backend Development
+- Cloud Fundamentals
+
+## Connect With Me
+
+- LinkedIn: www.linkedin.com/in/zynx-sunny
+- Portfolio: https://my-portfolio-cfn2.vercel.app/ 
