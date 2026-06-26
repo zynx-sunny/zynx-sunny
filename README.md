@@ -1,37 +1,60 @@
 # Hi, I'm Sunny Kumar 👋
 
-## About Me
+## 🚀 About Me
 
 - 🎓 BCA Student
-- 💻 Learning Software Engineering
-- 🐧 Exploring Linux and Cloud Technologies
-- 🚀 Building projects and improving every day
+- 💻 Aspiring DevOps Engineer
+- 🐧 Passionate about Linux, Cloud Computing, and Automation
+- ☁️ Currently learning AWS, Docker, and CI/CD
+- 📚 Continuously improving through hands-on projects
+- 🎯 Goal: Build scalable, reliable, and automated infrastructure
 
-## Tech Stack
+---
 
-- React
-- Node.js
-- Express.js
-- MongoDB
-- Git & GitHub
-- Linux
+## 🛠️ Tech Stack
 
-## Featured Projects
+- 🐧 Linux
+- 🌐 Computer Networking
+- 🔀 Git & GitHub
+- ☁️ Amazon Web Services (AWS)
+- 🐳 Docker
+- 📜 Shell Scripting
+- 🌍 Nginx
 
-### 📝 MERN Notes App
-Full Stack Notes Application with JWT Authentication and MongoDB.
+---
 
-### 🌐 Portfolio Website
-Personal portfolio showcasing my projects and learning journey.
+## 📖 Currently Learning
 
-## Currently Learning
+- CI/CD
+- GitHub Actions
+- Jenkins
+- Terraform
+- Kubernetes
 
-- Linux
-- Git & GitHub
-- Backend Development
-- Cloud Fundamentals
+---
 
-## Connect With Me
+## 🎯 Current Focus
 
-- LinkedIn: www.linkedin.com/in/zynx-sunny
-- Portfolio: https://my-portfolio-cfn2.vercel.app/ 
+- Building hands-on DevOps projects
+- Learning Cloud Infrastructure
+- Automating deployments
+- Improving Linux administration skills
+
+---
+
+## 📂 Featured Projects
+
+### 🌐 Personal Portfolio
+
+A personal portfolio showcasing my technical skills, certifications, DevOps learning journey, and projects.
+
+### ☁️ DevOps Projects
+
+This repository will contain Linux, Docker, AWS, CI/CD, and Infrastructure Automation projects as I continue my learning journey.
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: https://linkedin.com/in/zynx-sunny
+- 🌐 Portfolio: https://my-portfolio-cfn2.vercel.app
